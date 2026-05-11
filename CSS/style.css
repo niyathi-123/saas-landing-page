@@ -1,0 +1,577 @@
+html{
+    scroll-behavior:smooth;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    background:
+    radial-gradient(circle at top left,#2b2b2b 0%,#1f1f1f 40%);
+
+    color:white;
+
+    font-family:'Inter',sans-serif;
+
+    overflow-x:hidden;
+}
+
+
+/* NAVBAR */
+
+.navbar{
+
+    width:100%;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:25px 80px;
+}
+
+.logo{
+
+    font-size:24px;
+
+    font-weight:700;
+}
+
+.nav-links{
+
+    display:flex;
+
+    list-style:none;
+
+    gap:40px;
+}
+
+.nav-links a{
+
+    text-decoration:none;
+
+    color:#d3d3d3;
+
+    transition:0.3s;
+}
+
+.nav-links a:hover{
+
+    color:white;
+}
+
+.nav-btn{
+
+    background:#b49cff;
+
+    border:none;
+
+    padding:12px 24px;
+
+    border-radius:10px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+.nav-btn:hover{
+
+    transform:translateY(-3px);
+}
+
+
+/* HERO SECTION */
+
+.hero{
+
+    min-height:90vh;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:80px;
+}
+
+.hero-text{
+
+    width:50%;
+}
+
+.hero-text h1{
+
+    font-size:72px;
+
+    line-height:1.1;
+
+    margin-bottom:20px;
+}
+
+.hero-text p{
+
+    color:#b3b3b3;
+
+    font-size:18px;
+
+    margin-bottom:30px;
+
+    width:80%;
+}
+
+.hero-btn{
+
+    background:#f5c451;
+
+    border:none;
+
+    padding:14px 28px;
+
+    border-radius:10px;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+.hero-btn:hover{
+
+    transform:translateY(-4px) scale(1.03);
+
+    box-shadow:0 10px 20px rgba(245,196,81,0.3);
+}
+
+.hero-card{
+
+    width:40%;
+
+    display:flex;
+
+    justify-content:center;
+}
+
+.dashboard-card{
+
+    width:380px;
+
+    height:320px;
+
+    background:#2a2a2a;
+
+    border-radius:24px;
+
+    box-shadow:0 10px 40px rgba(0,0,0,0.4);
+
+    transition:0.3s;
+
+    border:1px solid #333;
+}
+
+.dashboard-card:hover{
+
+    transform:scale(1.03);
+}
+
+/* LOGOS SECTION */
+
+.logos{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:80px;
+
+    padding:40px 80px;
+
+    color:#777;
+
+    font-size:20px;
+
+    font-weight:600;
+}
+
+.logo-item{
+
+    transition:0.3s;
+}
+
+.logo-item:hover{
+
+    color:white;
+
+    transform:translateY(-3px);
+}
+
+/* FEATURES SECTION */
+
+.features{
+
+    padding:100px 80px;
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:30px;
+}
+
+.feature-card{
+
+    background:#2a2a2a;
+
+    padding:40px;
+
+    border-radius:24px;
+
+    transition:0.3s;
+
+    box-shadow:0 10px 30px rgba(0,0,0,0.3);
+
+    border:1px solid #333;
+}
+
+.feature-card:hover{
+
+    transform:translateY(-10px);
+}
+
+.feature-card h3{
+
+    font-size:24px;
+
+    margin-bottom:20px;
+}
+
+.feature-card p{
+
+    color:#b3b3b3;
+
+    line-height:1.7;
+}
+
+/* TESTIMONIAL SECTION */
+
+.testimonial{
+
+    padding:100px 80px;
+}
+
+.testimonial-card{
+
+    background:#b49cff;
+
+    color:black;
+
+    padding:60px;
+
+    border-radius:30px;
+
+    max-width:1000px;
+
+    margin:auto;
+
+    transition:0.3s;
+}
+
+.testimonial-card:hover{
+
+    transform:translateY(-8px);
+}
+
+.testimonial-card p{
+
+    font-size:24px;
+
+    line-height:1.8;
+
+    margin-bottom:25px;
+
+    font-weight:500;
+}
+
+.testimonial-card h4{
+
+    font-size:18px;
+
+    font-weight:700;
+}
+
+/* CONTACT SECTION */
+
+.contact{
+
+    padding:100px 80px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    gap:50px;
+}
+
+.contact-text{
+
+    width:50%;
+}
+
+.contact-text h2{
+
+    font-size:56px;
+
+    margin-bottom:20px;
+}
+
+.contact-text p{
+
+    color:#b3b3b3;
+
+    font-size:18px;
+
+    line-height:1.8;
+
+    margin-bottom:30px;
+}
+
+.contact-btn{
+
+    background:#f5c451;
+
+    border:none;
+
+    padding:14px 28px;
+
+    border-radius:12px;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+.contact-btn:hover{
+
+    transform:translateY(-5px) scale(1.03);
+
+    box-shadow:0 10px 20px rgba(245,196,81,0.3);
+}
+.contact-card{
+
+    width:420px;
+
+    height:280px;
+
+    background:#dff4ef;
+
+    border-radius:30px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,0.3);
+
+    transition:0.3s;
+}
+
+.contact-card:hover{
+
+    transform:scale(1.03);
+}
+
+/* FOOTER */
+
+.footer{
+
+    padding:60px 80px;
+
+    border-top:1px solid #333;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    flex-wrap:wrap;
+
+    gap:30px;
+}
+
+.footer-logo{
+
+    font-size:24px;
+
+    font-weight:700;
+}
+
+.footer-links{
+
+    display:flex;
+
+    gap:30px;
+}
+
+.footer-links a{
+
+    color:#b3b3b3;
+
+    text-decoration:none;
+
+    transition:0.3s;
+}
+
+.footer-links a:hover{
+
+    color:white;
+}
+
+.copyright{
+
+    color:#777;
+}
+
+/* CONTACT CARD INNER DESIGN */
+
+.contact-card{
+
+    position:relative;
+
+    overflow:hidden;
+}
+
+.small-window{
+
+    width:220px;
+
+    height:120px;
+
+    background:#ffffff;
+
+    border-radius:18px;
+
+    position:absolute;
+
+    top:50px;
+
+    left:50px;
+}
+
+.message-box{
+
+    width:140px;
+
+    height:18px;
+
+    background:#d9d9d9;
+
+    border-radius:20px;
+
+    position:absolute;
+
+    top:90px;
+
+    left:80px;
+}
+
+.floating-circle{
+
+    width:70px;
+
+    height:70px;
+
+    border-radius:50%;
+
+    background:#ff7a59;
+
+    position:absolute;
+
+    top:30px;
+
+    right:40px;
+}
+
+/* DASHBOARD INNER DESIGN */
+
+.dashboard-card{
+
+    position:relative;
+
+    overflow:hidden;
+}
+
+.mini-card{
+
+    width:140px;
+
+    height:70px;
+
+    background:#4a4a4a;
+
+    border-radius:16px;
+
+    position:absolute;
+}
+
+.top-card{
+
+    top:30px;
+
+    left:30px;
+}
+
+.chart-line{
+
+    width:220px;
+
+    height:12px;
+
+    background:#444;
+
+    border-radius:20px;
+
+    position:absolute;
+
+    bottom:90px;
+
+    left:30px;
+}
+
+.chart-line.small{
+
+    width:160px;
+
+    bottom:60px;
+}
+
+.circle-chart{
+
+    width:90px;
+
+    height:90px;
+
+    border-radius:50%;
+
+    border:12px solid #b49cff;
+
+    position:absolute;
+
+    right:40px;
+
+    top:110px;
+}
